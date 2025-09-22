@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Rakesh - Premium Accessories</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <style>
+        .hero-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .category-btn:hover {
+            background-color: #4f46e5;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i data-feather="shopping-bag" class="text-indigo-600 h-8 w-8"></i>
+                        <span class="ml-2 text-xl font-bold text-gray-900">Dev Rakesh</span>
+                    </div>
+                    <div class="hidden md:ml-6 md:flex md:space-x-8">
+    <a href="index.html" class="border-indigo-500 text-gray-900 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Home</a>
+    <a href="products.html" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">All Products</a>
+    <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">Deals</a>
+    <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 border-b-2 text-sm font-medium">About</a>
+</div>
+                </div>
+                <div class="flex items-center">
+                    <div class="flex-1 flex items-center justify-center px-2 lg:ml-6 lg:justify-end">
+                        <div class="max-w-lg w-full lg:max-w-xs">
+                            <label for="search" class="sr-only">Search</label>
+                            <div class="relative">
+                                <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+                                    <i data-feather="search" class="h-5 w-5 text-gray-400"></i>
+                                </div>
+                                <input id="search" name="search" class="block w-full pl-10 pr-3 py-2 border border-gray-300 rounded-md leading-5 bg-white placeholder-gray-500 focus:outline-none focus:placeholder-gray-400 focus:ring-1 focus:ring-indigo-500 focus:border-indigo-500 sm:text-sm" placeholder="Search" type="search">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ml-4 flex items-center md:ml-6">
+                        <button type="button" class="p-1 rounded-full text-gray-400 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            <i data-feather="heart" class="h-6 w-6"></i>
+                        </button>
+                        <a href="cart.html" class="ml-3 p-1 rounded-full text-gray-400 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+    <i data-feather="shopping-cart" class="h-6 w-6"></i>
+</a>
+                        <button type="button" class="ml-3 p-1 rounded-full text-gray-400 hover:text-gray-500 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            <i data-feather="user" class="h-6 w-6"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-gradient">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 lg:py-24">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
+                <div data-aos="fade-right">
+                    <h1 class="text-4xl font-extrabold tracking-tight text-white sm:text-5xl lg:text-6xl">
+                        Premium Accessories for Your Lifestyle
+                    </h1>
+                    <p class="mt-3 max-w-3xl text-lg text-indigo-100">
+                        Discover the finest collection of speakers, headphones, and premium glasses at Dev Rakesh.
+                    </p>
+                    <div class="mt-8 sm:flex">
+                        <div class="rounded-md shadow">
+                            <a href="#" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10">
+                                Shop Now
+                            </a>
+                        </div>
+                        <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
+                            <a href="#" class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-500 bg-opacity-60 hover:bg-opacity-70 md:py-4 md:text-lg md:px-10">
+                                View Deals
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 lg:mt-0" data-aos="fade-left">
+                    <img class="w-full rounded-lg shadow-xl" src="http://static.photos/technology/1200x630/42" alt="Premium accessories">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Categories -->
+    <div class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Shop by Category
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Find the perfect accessory for your needs
+                </p>
+            </div>
+            <div class="mt-10 grid grid-cols-2 gap-6 md:grid-cols-4">
+                <div class="category-btn cursor-pointer rounded-lg bg-gray-50 p-6 text-center transition duration-300 ease-in-out">
+                    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-indigo-100">
+                        <i data-feather="headphones" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-4 text-sm font-medium text-gray-900">Headphones</h3>
+                    <p class="mt-1 text-sm text-gray-500">Premium sound</p>
+                </div>
+                <div class="category-btn cursor-pointer rounded-lg bg-gray-50 p-6 text-center transition duration-300 ease-in-out">
+                    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-indigo-100">
+                        <i data-feather="speaker" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-4 text-sm font-medium text-gray-900">Speakers</h3>
+                    <p class="mt-1 text-sm text-gray-500">Powerful audio</p>
+                </div>
+                <div class="category-btn cursor-pointer rounded-lg bg-gray-50 p-6 text-center transition duration-300 ease-in-out">
+                    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-indigo-100">
+                        <i data-feather="bluetooth" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-4 text-sm font-medium text-gray-900">Bluetooth</h3>
+                    <p class="mt-1 text-sm text-gray-500">Wireless freedom</p>
+                </div>
+                <div class="category-btn cursor-pointer rounded-lg bg-gray-50 p-6 text-center transition duration-300 ease-in-out">
+                    <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-indigo-100">
+                        <i data-feather="eye" class="h-8 w-8 text-indigo-600"></i>
+                    </div>
+                    <h3 class="mt-4 text-sm font-medium text-gray-900">Glasses</h3>
+                    <p class="mt-1 text-sm text-gray-500">Premium eyewear</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Products -->
+   <div class="bg-gray-50 py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:text-center">
+    <h2 class="text-3xl font-extrabold ...">Featured Products</h2>
+    <p class="mt-4 max-w-2xl ...">Our most popular accessories this season</p>
+</div>
+
+<div id="product-grid-container" class="mt-10 grid grid-cols-1 gap-y-10 gap-x-6 sm:grid-cols-2 lg:grid-cols-4 xl:gap-x-8">    </div>
+</div>
+    <!-- Deals Section -->
+    <div class="bg-indigo-700">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8 lg:py-24">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 lg:items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+                        <span class="block">Flash Sale!</span>
+                        <span class="block text-indigo-200">Limited Time Offers</span>
+                    </h2>
+                    <p class="mt-3 max-w-3xl text-lg text-indigo-100">
+                        Get up to 40% off on selected premium accessories. Offer ends soon!
+                    </p>
+                    <div class="mt-8 flex">
+                        <div class="inline-flex rounded-md shadow">
+                            <a href="#" class="inline-flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-indigo-600 bg-white hover:bg-indigo-50">
+                                Shop Deals
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 lg:mt-0" data-aos="fade-left">
+                    <div class="bg-white rounded-lg shadow-xl overflow-hidden">
+                        <div class="px-6 py-8 sm:p-10 sm:pb-6">
+                            <div class="flex items-center">
+                                <img class="h-16 w-16 rounded-full" src="http://static.photos/technology/200x200/5" alt="Deal product">
+                                <div class="ml-4">
+                                    <h4 class="text-lg leading-6 font-medium text-gray-900">Noise Cancelling Headphones</h4>
+                                    <div class="flex items-baseline">
+                                        <span class="text-2xl font-extrabold text-indigo-600">$129</span>
+                                        <span class="ml-2 text-sm font-medium text-gray-500 line-through">$199</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-6">
+                                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                                    <div class="bg-indigo-600 h-2.5 rounded-full" style="width: 70%"></div>
+                                </div>
+                                <p class="mt-2 text-sm text-gray-500">Only 12 left at this price!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="bg-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    What Our Customers Say
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Don't just take our word for it
+                </p>
+            </div>
+            <div class="mt-10 grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-3">
+                <div class="bg-gray-50 p-6 rounded-lg" data-aos="fade-up">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/1" alt="Customer">
+                        </div>
+                        <div class="ml-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                </div>
+                            </div>
+                            <div class="text-sm font-medium text-gray-900">Sarah Johnson</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 text-base text-gray-500">
+                        <p>The wireless headphones I bought from Dev Rakesh are amazing! The sound quality is exceptional and the battery life lasts all day.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/2" alt="Customer">
+                        </div>
+                        <div class="ml-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                </div>
+                            </div>
+                            <div class="text-sm font-medium text-gray-900">Michael Chen</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 text-base text-gray-500">
+                        <p>I'm extremely satisfied with my purchase. The premium glasses are not only stylish but also very comfortable to wear all day.</p>
+                    </div>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0">
+                            <img class="h-10 w-10 rounded-full" src="http://static.photos/people/200x200/3" alt="Customer">
+                        </div>
+                        <div class="ml-4">
+                            <div class="flex items-center">
+                                <div class="flex items-center">
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                    <i data-feather="star" class="text-yellow-400 h-4 w-4"></i>
+                                </div>
+                            </div>
+                            <div class="text-sm font-medium text-gray-900">Emma Rodriguez</div>
+                        </div>
+                    </div>
+                    <div class="mt-4 text-base text-gray-500">
+                        <p>The Bluetooth speaker exceeded my expectations. The sound is crisp and clear, and it's perfect for outdoor gatherings.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="bg-indigo-50">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:py-16 lg:px-8 lg:flex lg:items-center">
+            <div class="lg:w-0 lg:flex-1" data-aos="fade-right">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">
+                    Sign up for our newsletter
+                </h2>
+                <p class="mt-3 max-w-3xl text-lg leading-6 text-gray-500">
+                    Get the latest deals and product updates straight to your inbox.
+                </p>
+            </div>
+            <div class="mt-8 lg:mt-0 lg:ml-8" data-aos="fade-left">
+                <form class="sm:flex">
+                    <label for="email-address" class="sr-only">Email address</label>
+                    <input id="email-address" name="email-address" type="email" autocomplete="email" required class="w-full px-5 py-3 border border-gray-300 shadow-sm placeholder-gray-400 focus:ring-indigo-500 focus:border-indigo-500 sm:max-w-xs rounded-md" placeholder="Enter your email">
+                    <div class="mt-3 rounded-md shadow sm:mt-0 sm:ml-3 sm:flex-shrink-0">
+                        <button type="submit" class="w-full flex items-center justify-center px-5 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500">
+                            Subscribe
+                        </button>
+                    </div>
+                </form>
+                <p class="mt-3 text-sm text-gray-500">
+                    We care about your data. Read our
+                    <a href="#" class="font-medium text-indigo-600 underline">
+                        Privacy Policy
+                    </a>.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Shop</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">All Products</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">New Arrivals</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Deals</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Support</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Contact Us</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">FAQs</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Shipping</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Returns</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Company</h3>
+                    <ul class="mt-4 space-y-4">
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">About Us</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Blog</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Careers</a></li>
+                        <li><a href="#" class="text-base text-gray-300 hover:text-white">Press</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-gray-400 tracking-wider uppercase">Connect</h3>
+                    <div class="mt-4 flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="facebook" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="instagram" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="twitter" class="h-6 w-6"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i data-feather="youtube" class="h-6 w-6"></i>
+                        </a>
+                    </div>
+                    <div class="mt-6">
+                        <p class="text-base text-gray-300">Download our app</p>
+                        <div class="mt-2 flex space-x-4">
+                            <a href="#">
+                                <img class="h-10" src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Download_on_the_App_Store_Badge.svg/1200px-Download_on_the_App_Store_Badge.svg.png" alt="App Store">
+                            </a>
+                            <a href="#">
+                                <img class="h-10" src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Google_Play_Store_badge_EN.svg/1200px-Google_Play_Store_badge_EN.svg.png" alt="Play Store">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8">
+                <p class="text-base text-gray-400 text-center">
+                    &copy; 2023 Dev Rakesh. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+   ... (Footer का कोड) ...
+
+    <script src="script.js"></script> <script>
+       AOS.init({
+        duration: 800,
+        easing: 'ease-in-out',
+        once: true
+    });
+    feather.replace();
+</script>

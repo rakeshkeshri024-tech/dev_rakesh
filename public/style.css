@@ -1,0 +1,249 @@
+/* यह हमारी स्टाइलशीट है */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* हल्का ग्रे बैकग्राउंड */
+    color: #333333; /* गहरा ग्रे टेक्स्ट कलर */
+}
+
+header {
+    background-color: #333333; /* गहरा ग्रे बैकग्राउंड */
+    color: #ffffff; /* सफ़ेद टेक्स्ट */
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    padding: 20px;
+    text-align: center;
+}
+
+footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+    position: fixed; /* फुटर को हमेशा नीचे रखने के लिए */
+    bottom: 0;
+    width: 100%;
+}
+/* --- Navigation Bar Styles --- */
+header {
+    display: flex; /* आइटम्स को एक लाइन में लाने के लिए */
+    justify-content: space-between; /* आइटम्स के बीच स्पेस देने के लिए */
+    align-items: center; /* आइटम्स को वर्टिकली सेंटर में लाने के लिए */
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style-type: none; /* बुलेट पॉइंट्स हटाने के लिए */
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline; /* लिस्ट आइटम्स को एक लाइन में लाने के लिए */
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none; /* लिंक के नीचे की लाइन हटाने के लिए */
+    font-size: 16px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline; /* लिंक पर माउस ले जाने पर अंडरलाइन दिखाने के लिए */
+}
+
+
+/* --- Product Grid Styles --- */
+main h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap; /* जगह न होने पर आइटम्स को अगली लाइन में भेजने के लिए */
+    justify-content: center; /* कार्ड्स को सेंटर में रखने के लिए */
+    gap: 20px; /* कार्ड्स के बीच में गैप देने के लिए */
+    padding-bottom: 60px; /* फुटर से स्पेस देने के लिए */
+}
+
+.product-card {
+    width: 220px;
+    height: 300px;
+    background-color: #ffffff;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* हल्की सी परछाई देने के लिए */
+}
+/* --- Product Card Content Styles --- */
+
+.product-card {
+    /* আগের কোড পরিবর্তন করার দরকার নেই, শুধু কিছু নতুন জিনিস যোগ করুন */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.product-card .price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.product-card button:hover {
+    background-color: #0056b3;
+}
+/* --- Responsive Design (for Mobile) --- */
+/* यह CSS तभी लागू होगा जब स्क्रीन की चौड़ाई 680px या उससे कम होगी */
+
+@media (max-width: 680px) {
+
+    header {
+        flex-direction: column; /* लोगो और मेनू को ऊपर-नीचे कर देगा */
+        padding: 15px;
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    nav ul li {
+        display: block; /* मेनू आइटम्स को अलग-अलग लाइन में दिखाएगा */
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .product-grid {
+        /* मोबाइल पर ग्रिड में थोड़ा कम गैप */
+        gap: 15px;
+    }
+
+    .product-card {
+        /* मोबाइल पर कार्ड की चौड़ाई थोड़ी ज्यादा ताकि स्क्रीन भर जाए */
+        width: 80%;
+    }
+
+    footer {
+        /* फुटर को फिक्स रखने से मोबाइल पर दिक्कत हो सकती है, इसलिए स्टैटिक कर दें */
+        position: static;
+    }
+}
+/* --- Cart Counter Styles --- */
+#cart {
+    background-color: #007bff;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+
+#cart-count {
+    font-weight: bold;
+}
+/* --- Cart Page Styles --- */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+}
+#cart-total-container {
+    margin-top: 20px;
+    text-align: right;
+}
+/* --- Remove Button Styles --- */
+.remove-btn {
+    background-color: #dc3545; /* Red color */
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.remove-btn:hover {
+    background-color: #c82333;
+}
+/* --- Admin Form Styles --- */
+.admin-form {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.admin-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+.admin-form input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.admin-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.admin-form button:hover {
+    background-color: #218838;
+}
+/* --- Edit Button Styles --- */
+.edit-btn {
+    background-color: #007bff; /* Blue color */
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-right: 10px;
+}
+.edit-btn:hover {
+    background-color: #0056b3;
+}

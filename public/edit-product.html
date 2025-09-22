@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Product - MyStore</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="bg-white shadow-lg">
+         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-gray-900">MyStore Admin</span>
+                </div>
+                <div class="flex items-center">
+                    <a href="admin.html" class="text-sm font-medium text-indigo-600 hover:text-indigo-500">Back to Admin</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        <h1 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Edit Product</h1>
+
+        <div class="mt-8">
+            <form id="edit-product-form" class="admin-form mt-4">
+                <label for="productId">Product ID:</label>
+                <input type="text" id="productId" name="productId" required>
+
+                <label for="name">Product Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="price">Price:</label>
+                <input type="number" id="price" name="price" required>
+
+                <label for="imageUrl">Image URL:</label>
+                <input type="text" id="imageUrl" name="imageUrl" required>
+
+                <button type="submit">Update Product</button>
+            </form>
+            <p id="update-success-message" class="mt-4 text-center text-green-600 font-bold"></p>
+        </div>
+    </main>
+<script src="edit-product.js"></script>
+    </body>
+</html>
